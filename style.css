@@ -1,0 +1,31 @@
+/* Use Inter font family */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Style for active navigation link */
+.nav-link-active {
+    color: #2563eb; /* blue-600 */
+    font-weight: 700;
+}
+
+/* Simple animation for section loading */
+.section-fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.8s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Background image for the hero section */
+.hero-background {
+    background-image: url('https://sman16-sby.sch.id/wp-content/uploads/2024/07/IMG_9864-scaled.jpg');
+}

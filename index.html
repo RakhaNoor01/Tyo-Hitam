@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelas XI-7 - SMAN 16 Surabaya</title>
+
+    <!-- Librari Eksternal -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white/90 backdrop-blur-lg shadow-md sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <a href="#home" class="flex items-center space-x-3">
+                    <img class="h-12 w-12" src="https://placehold.co/100x100/3B82F6/FFFFFF?text=16&font=inter"
+                        alt="Logo SMAN 16 Surabaya">
+                    <div>
+                        <p class="text-xl font-bold text-gray-900">SMAN 16 Surabaya</p>
+                        <p class="text-sm text-gray-500 font-medium">Kelas Digital XI-7</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home"
+                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors duration-300 font-semibold uppercase">Home</a>
+                    <a href="#about"
+                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors duration-300 font-semibold uppercase">About
+                        Us</a>
+                    <a href="#profil"
+                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors duration-300 font-semibold uppercase">Profil
+                        Sekolah</a>
+                    <a href="#galeri"
+                        class="nav-link text-gray-600 hover:text-blue-600 transition-colors duration-300 font-semibold uppercase">Gallery</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button"
+                        class="bg-white inline-flex items-center justify-center p-2 rounded-md text-gray-500 hover:text-blue-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500"
+                        aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Buka menu utama</span>
+                        <i data-feather="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-100 uppercase">Home</a>
+                <a href="#about"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-100 uppercase">About
+                    Us</a>
+                <a href="#profil"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-100 uppercase">Profil
+                    Sekolah</a>
+                <a href="#galeri"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-100 uppercase">Gallery</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pb-12">
+
+        <section id="home"
+            class="relative min-h-screen flex items-center justify-center text-center px-4 overflow-hidden">
+
+            <div class="hero-background absolute inset-0 bg-cover bg-center"></div>
+
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10">
+                <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter text-white shadow-lg">
+                    Selamat Datang
+                </h1>
+                <p class="mt-2 text-2xl md:text-3xl font-bold text-gray-200">di Website Digital Kelas XI-7</p>
+                <p class="mt-6 max-w-2xl mx-auto text-lg text-gray-100">Tugas Sekolah beretalase kreativitas dan
+                    semangat belajar kami di SMAN 16 Surabaya. Tyo Niggers.</p>
+                <div class="mt-10">
+                    <a href="#profil"
+                        class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-blue-700 transition-transform transform hover:scale-105 shadow-lg">Mulai
+                        Eksplorasi</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About (Among) Us -->
+        <section id="about" class="py-24 bg-white section-fade-in">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <h2 class="text-base font-semibold text-blue-600 tracking-wide uppercase">Tentang Kami</h2>
+                <p class="mt-2 text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl">Proyek Digital Kelas
+                    XI-7</p>
+                <p class="mt-4 text-xl text-gray-600 leading-relaxed">
+                    Website ini adalah etalase digital dari Kelas XI-7 SMAN 16 Surabaya. Berawal dari keisengan sebuah
+                    tugas, proyek ini berevolusi menjadi kanvas kreativitas kami. Inilah cerminan semangat kami: 'Keen
+                    Pool'—selalu keren, penuh semangat, dan siap berinovasi.
+                </p>
+                <div class="mt-8">
+                    <a href="https://www.google.com/" target="_blank"
+                        class="inline-flex items-center gap-2 bg-pink-100 text-pink-700 font-bold py-3 px-6 rounded-full text-lg hover:bg-pink-200 transition-colors shadow-sm">
+                        <i data-feather="link"></i>
+                        Inspirasi Awal Kami
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profil Sekolah -->
+        <section id="profil" class="py-24 bg-gray-50 section-fade-in">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold text-blue-600 tracking-wide uppercase">Profil Sekolah</h2>
+                    <p class="mt-2 text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl">SMAN 16 Surabaya
+                    </p>
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">Mencetak Generasi Unggul, Berkarakter, dan
+                        Berwawasan Global.</p>
+                </div>
+
+                <!-- Profile Content -->
+                <div class="mt-20 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-1 gap-12">
+                    <!-- Lore -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg flex items-start space-x-6">
+                        <div class="flex-shrink-0 bg-blue-100 text-blue-600 rounded-full p-4">
+                            <i data-feather="archive" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Sejarah Singkat</h3>
+                            <p class="mt-2 text-lg text-gray-600 leading-relaxed">Sejak 1982, SMAN 16 Surabaya telah
+                                menjadi pilar pendidikan berkualitas di Surabaya. Kami berkomitmen kuat pada inovasi
+                                untuk memberikan pendidikan terbaik yang relevan dengan tantangan zaman.</p>
+                        </div>
+                    </div>
+
+                    <!-- Visi & Misi -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg flex items-start space-x-6">
+                        <div class="flex-shrink-0 bg-green-100 text-green-600 rounded-full p-4">
+                            <i data-feather="target" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Visi & Misi</h3>
+                            <p class="mt-2 text-lg text-gray-600 leading-relaxed">Visi kami adalah mewujudkan insan yang
+                                beriman, cerdas, berprestasi, dan berkarakter. Misi kami adalah mengembangkan seluruh
+                                potensi siswa, baik akademik maupun non-akademik, dalam lingkungan yang peduli dan
+                                berbudaya.</p>
+                        </div>
+                    </div>
+
+                    <!-- Fasilitas -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg flex items-start space-x-6">
+                        <div class="flex-shrink-0 bg-purple-100 text-purple-600 rounded-full p-4">
+                            <i data-feather="layers" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Fasilitas Unggulan</h3>
+                            <ul class="mt-2 text-lg text-gray-600 leading-relaxed list-disc list-inside space-y-1">
+                                <li>Laboratorium Komputer, Bahasa, dan Sains Modern</li>
+                                <li>Perpustakaan dengan Koleksi Digital</li>
+                                <li>Lapangan Olahraga Terpadu (Basket, Futsal, Voli)</li>
+                                <li>Kantin Sehat dan Area Terbuka Hijau</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="galeri" class="py-24 bg-white section-fade-in">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold text-blue-600 tracking-wide uppercase">Galeri Sekolah</h2>
+                    <p class="mt-2 text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl">Wajah Sekolah Kami
+                    </p>
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">Potret kegiatan, prestasi, dan fasilitas
+                        yang ada di SMAN 16 Surabaya.</p>
+                </div>
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                    <div class="group relative col-span-2 md:col-span-1 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://cdn.rri.co.id/berita/Surabaya/o/1739238364898-WhatsApp_Image_2025-02-10_at_07.46.25/3e71mbv57wf87v5.jpeg"
+                            alt="Juara Lomba Robotik"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <h3 class="text-white text-xl font-bold">Hadapi SNBP, SMAN 16 Surabaya Gelar Coaching
+                                Portofolio Gambar</h3>
+                        </div>
+                    </div>
+                    <div class="group relative col-span-1 md:col-span-2 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://detiknews.id/wp-content/uploads/2024/05/Screenshot_20240510_072907_Gallery.jpg"
+                            alt="Taman Sekolah yang Asri"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <h3 class="text-white text-xl font-bold">Incredible Sixteen Cup 2K24 Diikuti 30 Sekolah,
+                                SMAN 16 Surabaya Jaring Pelajar Berprestasi</h3>
+                        </div>
+                    </div>
+                    <div class="group relative col-span-1 md:col-span-2 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://moneytalk.id/wp-content/uploads/2025/05/1746954651813.png"
+                            alt="Perpustakaan Digital"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <h3 class="text-white text-xl font-bold">Jokowi Adu Domba Prabowo dan Megawati</h3>
+                        </div>
+                    </div>
+                    <div class="group relative col-span-2 md:col-span-1 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://assets.kompasiana.com/items/album/2025/05/30/screen-shot-2025-05-30-at-12-55-53-6839487eed64157e5f5db603.png?t=o&v=736&x=414"
+                            alt="Pentas Seni Tahunan"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <h3 class="text-white text-xl font-bold">'Skibidi Toilet': Meme Viral Toilet Bernyanyi Siap
+                                Guncang Layar Lebar?"</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to your custom JS file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
